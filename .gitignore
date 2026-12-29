@@ -1,0 +1,19 @@
+# Local Python files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite3*
+*.db
+
+# Frontend and release builds
+node_modules/
+frontend/dist/
+SwipeWise.html
+SwipeWise-Publish.zip
+
+# Local configuration
+.env
+.env.*
+*.log
+.DS_Store
